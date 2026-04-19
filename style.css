@@ -1,0 +1,143 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* BODY */
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #0f172a 0%, #020617 100%);
+    overflow: hidden;
+    font-family: sans-serif;
+  }
+  
+  /* BACKGROUND BINTANG */
+  body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url("https://www.transparenttextures.com/patterns/stardust.png");
+    opacity: 0.3;
+  }
+  
+  /* CONTAINER */
+  .orbit-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+  }
+  
+  /* FOTO TENGAH */
+  .center {
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    box-shadow: 
+      0 0 25px #22c55e,
+      0 0 60px rgba(34,197,94,0.5);
+  }
+  
+  .center img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* ORBIT */
+  .orbit {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+  
+    animation: rotate 20s linear infinite;
+  
+    border: 2px solid rgba(34, 197, 94, 0.3);
+    box-shadow: 
+      0 0 20px #22c55e,
+      inset 0 0 20px #22c55e;
+  }
+  
+  /* POSISI ITEM */
+  .item {
+    position: absolute;
+  }
+  
+  .item:nth-child(1) { top: 0; left: 50%; transform: translate(-50%, -50%); }
+  .item:nth-child(2) { top: 50%; right: 0; transform: translate(50%, -50%); }
+  .item:nth-child(3) { bottom: 0; left: 50%; transform: translate(-50%, 50%); }
+  .item:nth-child(4) { top: 50%; left: 0; transform: translate(-50%, -50%); }
+  
+  /* ICON WRAPPER */
+  .icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: rgba(30, 41, 59, 0.8);
+    backdrop-filter: blur(10px);
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    border: 1px solid rgba(255,255,255,0.1);
+  
+    animation: counterRotate 20s linear infinite;
+    transition: 0.3s;
+  }
+  
+  /* ICON */
+  .icon i {
+    font-size: 26px;
+  }
+  
+  /* WARNA ICON */
+  .item:nth-child(1) i { color: #facc15; }
+  .item:nth-child(2) i { color: #22c55e; }
+  .item:nth-child(3) i { color: #e1306c; }
+  .item:nth-child(4) i { color: #ffffff; }
+  
+  /* HOVER */
+  .icon:hover {
+    transform: scale(1.3);
+    box-shadow: 0 0 25px currentColor;
+  }
+  
+  /* ANIMASI */
+  @keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  
+  @keyframes counterRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(-360deg); }
+  }
+  .panel {
+    position: absolute;
+    bottom: -140px;
+    width: 100%;
+    text-align: center;
+    color: white;
+  
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s;
+  }
+  
+  .panel.show {
+    opacity: 1;
+    transform: translateY(0);
+  }

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pendidikan</title>
+
+  <!-- ICON -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* BODY */
+    body {
+      margin: 0;
+      background: radial-gradient(circle at center, #0f172a 0%, #020617 100%);
+      color: white;
+      font-family: sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* JUDUL */
+    h1 {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    /* TIMELINE */
+    .timeline {
+      margin-top: 50px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    /* CARD */
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      background: rgba(30, 41, 59, 0.8);
+      backdrop-filter: blur(10px);
+      padding: 20px;
+      width: 350px;
+      border-radius: 12px;
+
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #38bdf8;
+    }
+
+    /* GAMBAR */
+    .card img {
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+      border-radius: 50%;
+      background: white;
+      padding: 5px;
+      box-shadow: 0 0 15px #38bdf8;
+    }
+
+    /* TEXT */
+    .card-content {
+      text-align: left;
+    }
+
+    /* ICON MUTER */
+    .edu-icon {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      font-size: 50px;
+      color: #38bdf8;
+      animation: spin 10s linear infinite;
+      opacity: 0.7;
+      text-shadow: 0 0 20px #38bdf8;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* BUTTON BACK */
+    .back {
+      display: block;
+      margin: 50px auto;
+      padding: 10px 20px;
+      background: #22c55e;
+      color: black;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .back:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ICON MUTER -->
+  <i class="fas fa-graduation-cap edu-icon"></i>
+
+  <!-- JUDUL -->
+  <h1>School History</h1>
+
+  <!-- TIMELINE -->
+  <div class="timeline">
+
+    <div class="card">
+      <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+      <div class="card-content">
+        <h2>Vocational School</h2>
+        <p>2022 - 2025</p>
+        <p>Computer and network engineer</p>
+      </div>
+    </div>
+
+
+  </div>
+
+  <!-- BUTTON -->
+  <button class="back" onclick="window.location.href='index.html'">
+    Back
+  </button>
+
+</body>
+</html>
